@@ -1,3 +1,3 @@
-Adapter for routing the IDC26 connectors on [Zotino](https://github.com/sinara-hw/Zotino/wiki), [Fastino](https://github.com/sinara-hw/Fastino/wiki), [Banker](https://github.com/sinara-hw/Banker/wiki), and [Stabilizer](https://github.com/sinara-hw/Stabilizer/wiki) to SMA. 
+Adapter for routing the IDC26 connectors on [Zotino](https://github.com/sinara-hw/Zotino/wiki), [Fastino](https://github.com/sinara-hw/Fastino/wiki), [Banker](https://github.com/sinara-hw/Banker/wiki), and [Stabilizer](https://github.com/sinara-hw/Stabilizer/wiki) to 8x SMA on a 4HP panel. 
 
 A BNC version [BNC_IDC](https://github.com/sinara-hw/BNC_IDC/wiki) is also available.
